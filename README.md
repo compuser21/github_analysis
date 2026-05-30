@@ -1,12 +1,13 @@
 # GitHub Machine Learning Repositories Analysis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python">
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-green">
-  <img src="https://img.shields.io/badge/Matplotlib-Visualization-orange">
-  <img src="https://img.shields.io/badge/API-GitHub-black">
-  <img src="https://img.shields.io/badge/Status-Completed-success">
-</p>
+![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458.svg)
+![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243.svg)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)
+![Github](https://img.shields.io/badge/API-GitHub-black.svg)
+![Data Cleaning](https://img.shields.io/badge/Focus-Data%20Analysis-red.svg)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen.svg)
 
 ## 📌 Project Overview
 
