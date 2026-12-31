@@ -319,3 +319,11 @@ Both organizations and independent developers contribute significantly to succes
 Repository popularity is closely connected to community engagement, emphasizing the importance of active development and collaboration.
 
 This project demonstrates a complete data analysis workflow, from API data collection to insight generation.
+
+---
+
+## Author
+- Li Zhao (compuser21)
+- Aspiring Data Analyst / ML Engineer
+- Focus: Data Analysis, Machine Learning, and Real-world Data Projects
+- [GitHub: @compuser21](https://github.com/compuser21)
