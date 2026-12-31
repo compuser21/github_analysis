@@ -1,5 +1,7 @@
 # GitHub Machine Learning Repositories Analysis
 
+**English** | [简体中文](README.zh.md)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458.svg)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243.svg)
